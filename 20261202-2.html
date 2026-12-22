@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--풀페이지스타일연결-->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/fullpage.js/dist/fullpage.min.css" />
+    <style>
+        /*CDN연결스타일 보다 밑에 작성스타일 쓸 것*/
+        *{position: relative;padding: 0;margin: 0;}
+        .section{border: 10px solid red;}
+        .section1{}
+        .section .text-box{border: 10px solid black;font-size: 150px;display: flex;justify-content: center;}
+        .section .text{border: 1px solid pink;overflow: hidden;}
+        .section .text span{transition: 0.5s;}
+        .section .text:nth-child(2n-1) span{top: -150px;}
+        .section .text:nth-child(2n) span{top: 150px;}
+        .section.fp-completely .text span{top: 0;}
+        .section.fp-completely .text:nth-child(1) span{transition: 0.5s;}
+        .section.fp-completely .text:nth-child(2) span{transition: 1s;}
+        .section.fp-completely .text:nth-child(3) span{transition: 1.5s;}
+    </style>
+</head>
+
+<body>
+    <!--풀페이지 구조-->
+    <div id="fullpage">
+        <div class="section section1" data-anchor="s1">
+            <div class="text-box">
+                <div class="text"><span>텍</span></div>
+                <div class="text"><span>스</span></div>
+                <div class="text"><span>트</span></div>
+            </div>
+        </div>
+        <div class="section section2" data-anchor="s2">
+            <h1>두번째페이지</h1>
+        </div>
+        <div class="section section3" data-anchor="s3">
+            <h1>세번째페이지</h1>
+        </div>
+    </div>
+</body>
+<!--제이쿼리 먼저 연결 후 풀스크린 연결-->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/fullpage.js/dist/fullpage.min.js"></script>
+
+<script type="text/javascript">
+    var myFullpage = $('#fullpage').fullpage({
+        scrollOverflow: 0, //섹션안에 스크롤이 안생기게 *필수
+        navigation: 10, //오른쪽에 인디케이트
+        navigationPosition: 'left', //인디케이트 위치 변경
+        scrollingSpeed: 1000,  //섹션 넘어가는 속도
+        responsiveWidth:800,  //800이하일때는 휠사용x 스크롤사용되도록
+    });
+</script>
+
+</html>
