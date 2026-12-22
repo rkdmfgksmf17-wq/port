@@ -4,11 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>서민경의 그래픽 디자인 포트폴리오</title>
     <style>
         @import url('https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/variable/woff2/SUIT-Variable.css');
-         @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable.css');
-         @import url(https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css);
+        @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable.css');
+        @import url(https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css);
 
         * {
             padding: 0;
@@ -58,57 +58,128 @@
             color: #666;
         }
 
-        /*fixed-btn*/
-         .fixed-btn {
+        html {
+
+            scroll-behavior: smooth;
+        }
+
+        .fixed-btn {
+
             width: 100%;
+
             height: 80px;
+
             z-index: 999;
+
             position: fixed;
+
             right: 0;
+
             top: 0;
+
+            pointer-events: none;
+
         }
-        .web-btn {
-            padding: 10px 10px;
-            background-color: #666;
-            border-radius: 50px;
-            margin-top: 20px;
-            margin-right: 30px;
-            font-weight: 700;
-            position: inherit;
-            right: 0;
-            top: 0;
+
+        .design-switch {
+
+            position: absolute;
+
+            top: 20px;
+
+            right: 30px;
+
             display: flex;
+
             align-items: center;
-            justify-content: center;
+
+
+
+            border-radius: 50px;
+
+            padding: 5px;
+
+            height: 45px;
+
+            box-sizing: border-box;
+
+            pointer-events: auto;
+
         }
 
-        .web-btn a{color: white;}
+        /* 현재 페이지 표시 */
 
-        .web-btn i {
+        .graphic-label a{
+            padding: 0 20px;
+            font-size: 13px;
+            font-weight: 800;
+            color: black;
+        }
+
+        /* 웹디자인 이동 버튼 */
+
+        .web-btn {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 10px;
+
+            padding: 4px 5px 4px 15px;
+
+            border-radius: 50px;
+
+            font-size: 13px;
+
+            font-weight: 800;
+
+            background-color: gold;
+
+            color: black;
+
             transition: 0.3s;
+
         }
 
-        .fixed-btn .icon {
-            margin-left: 5px;
-            background-color: white;
-            padding: 4px;
+        .web-btn .icon {
+
+            background-color: #666;
+
+            color: white;
+
+            width: 30px;
+
+            height: 30px;
+
             border-radius: 50%;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
             transition: 0.3s;
+
         }
 
         .web-btn:hover {
-            background-color: black;
-            color: white;
-        }
 
-        .web-btn:hover i {
-            transform: rotate(45deg);
-            color: black;
-            transition: 0.3s;
+            background-color: black;
+
+            color: white;
+
         }
 
         .web-btn:hover .icon {
+
             background-color: gold;
+
+            color: black;
+
+            transform: rotate(45deg);
+
         }
 
         /*header*/
@@ -201,6 +272,7 @@
         .right .section3 .container .item:nth-child(2n) {
             border-right: none;
         }
+
         .right .section4 .container .item:nth-child(3n) {
             border-right: none;
         }
@@ -250,7 +322,30 @@
             box-sizing: border-box;
         }
 
-        
+        .right .section4 {}
+
+        .right .section4 .tool {
+            margin-bottom: 7px;
+        }
+
+        .section4 .item {
+            overflow: hidden;
+
+        }
+
+        .section4 img {
+            transition: 0.3s;
+            display: block;
+
+        }
+
+        .section4 img:hover {
+
+            transform: scale(1.03);
+
+            opacity: 0.85;
+
+        }
 
         .pop {
             position: fixed;
@@ -296,14 +391,21 @@
 
 <body>
     <div class="fixed-btn">
-        <div class="web-btn">
-            <a href="index.html">WEB DISIGN</a>
-            <div class="icon">
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        <div class="design-switch">
+            <a href="index.html" class="web-btn">
+                <span>WEB DESIGN</span>
+                <div class="icon">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </div>
+            </a>
+            <div class="graphic-label">
+                <a href="#비디오">GRAPHIC DESIGN</a>
             </div>
+            
         </div>
     </div>
 
+    <!--헤더-->
     <header>
         <h2><span>GRAPHIC ARCHIVE</span></h2>
     </header>
@@ -311,13 +413,121 @@
         <div class="left">
             <ul>
                 <div class="logo"><a href="#"><img src="포트폴리오 이미지/fa.png" alt=""></a></div>
+                <li><a href="#비디오">비디오 제작</a></li>
+                <li><a href="#웹사이트">WEB SITE </a></li>
                 <li><a href="#sns콘텐츠">SNS CONTENTS</a></li>
                 <li><a href="#카드뉴스">CARD NEWS</a></li>
-                <li><a href="#웹사이트">WEB SITE DESIGN</a></li>
-                <li><a href="#비디오">비디오 제작</a></li>
+
+
             </ul>
         </div>
         <div class="right">
+            <section class="section4 video" id="비디오">
+                <div class="section-title">
+                    <h2><span>VIDEOS</span></h2>
+                </div>
+                <div class="container">
+                    <div class="item">
+                        <a href="https://youtu.be/ySkKCR8WjGY" target="_blank"><img src="비디오썸1.png" alt=""></a>
+                    </div>
+                    <div class="item">
+                        <a href="https://youtu.be/4nAnaH996t0?si=XeBb0EA_o20ci-Qz" target="_blank"><img
+                                src="비디오썸2.png" alt=""></a>
+                    </div>
+                    <div class="item">
+                        <a href="https://youtu.be/s0p_cEqhXfM?si=cIdOsQHGBkgrs8Nl"><img src="비디오썸3.png" alt=""></a>
+                    </div>
+                    <div class="item text-box">
+                        <h5>선교 후기 영상</h5>
+                        <p class="tool">#Premiere pro #기획 #연출 #편집 #효과 #인코딩</p>
+                        <p>정기 케냐 선교 후 현지 사역과 경험을 나누는 인터뷰 영상입니다.
+                            촬영 기획부터 연출 및 편집까지 전 과정을 직접 담당했습니다.</p>
+                    </div>
+                    <div class="item text-box">
+                        <h5>수원 데이트 코스 추천영상</h5>
+                        <p class="tool">#Premiere pro #편집 #효과 #인코딩 #업로드</p>
+                        <p>유미사TV 채널의 1인 PD로 작업하며 제작한 수원 데이트 코스 추천 영상입니다.
+                            발랄한 MC의 분위기에 맞춰 역동적인 자막과 글씨 효과를 활용했습니다.
+                            정보 전달에 집중할 수 있도록 장소별 상세 설명과 다양한 시각 자료를 함께 구성했습니다.</p>
+                    </div>
+                    <div class="item text-box">
+                        <h5>히스뉴스 제보 영상</h5>
+                        <p class="tool">#Premiere pro #After effects #기획 #연출 #편집 #효과 #인코딩</p>
+                        <p>히스뉴스 채널에서 충격적인 제보 소식을 전달하기 위해 제작한 영상입니다.
+                            제보자의 익명성을 보호하기 위해 음성 변조를 적용하고 별도의 촬영 자료 없이 구성했습니다.
+                            에프터 이펙트로 시각 효과를 제작해 영상의 몰입도와 정보 전달력을 높였습니다.</p>
+                    </div>
+                </div>
+            </section>
+            <section class="section3 website" id="웹사이트">
+                <div class="section-title">
+                    <h2><span>WEB SITE</span> DESIGN</h2>
+                </div>
+                <div class="container">
+                    <div class="item">
+                        <img src="포트폴리오 이미지/웹목업1.png" alt="">
+                        <div class="text-box link">
+                            <a href="https://www.figma.com/proto/XwblnX4FxhI9sQXFjBz6Kw/%EC%A0%9C%EB%AA%A9-%EC%97%86%EC%9D%8C?node-id=49-323&t=2Z0jkpqVNaIYFjuG-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=49%3A323"
+                                target="_blank">피그마 보기</a>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <img src="포트폴리오 이미지/웹목업2.png.png" alt="">
+                        <div class="text-box link">
+                            <a href="https://www.figma.com/proto/XTRQjuXrPtQ1gO7XEbvPZj/20261117-%ED%9E%8C%EC%8A%A4-%EB%A6%AC%EB%89%B4%EC%96%BC-%EB%94%94%EC%9E%90%EC%9D%B8-%EC%8B%9C%EC%95%88?node-id=2101-13&t=SS0dM8QVb3GB08En-1&scaling=min-zoom&content-scaling=fixed&page-id=9%3A434"
+                                target="_blank">피그마 보기</a>
+                        </div>
+                    </div>
+
+                    <div class="item text-box">
+                        <h5>KQ ENT.홈페이지 리뉴얼 디자인</h5>
+                        <p>기존 웹사이트의 정적인 구성을 벗어나 브랜드 정체성과 방향성을 새롭게 담아낸 웹 리뉴얼 프로젝트입니다.<br> 블랙·화이트의 강렬한 대비와 네온 옐로우 포인트 컬러를
+                            활용해 KQ만의 역동적인 에너지와 독창적인 음악적 이미지를 시각화했습니다.<br> 아티스트의 성장과 끊임없는 도전, 글로벌 시장으로의 확장성을 담아 미래지향적인
+                            엔터테인먼트
+                            브랜드 경험을 구현했습니다.</p>
+                        <p class="tool">#Figma</p>
+                    </div>
+                    <div class="item text-box">
+                        <h5>hince 쇼핑몰 리뉴얼 디자인</h5>
+                        <p>힌스가 추구하는 자연스럽고 감각적인 아름다움을 효과적으로 전달하기 위한 공식 온라인 스토어 리뉴얼 프로젝트입니다.<br> 브랜드의 무드를 살린 비주얼과 제품 중심의
+                            레이아웃을
+                            통해 상품의 매력을 직관적으로 전달하고, 베스트셀러와 신제품,<br>브랜드 콘텐츠 및 오프라인 스토어 정보를 유기적으로 구성했습니다.<br>일관된 브랜드 아이덴티티를
+                            유지하면서
+                            제품 탐색과 구매로 이어지는 사용자 경험을 강화하는 데 중점을 두었습니다.</p>
+                        <p class="tool">#Figma</p>
+                    </div>
+                    <div class="item">
+                        <img src="포트폴리오 이미지/웹목업3.png.png" alt="">
+                        <div class="text-box link">
+                            <a href="https://www.figma.com/proto/7wQTb5lpWRcmjZDnnVwEfr/20261006%EC%9B%B9-%EC%88%98%EC%97%851-2-3?node-id=34-348&t=AcrrztUv45Xxja9p-1&scaling=scale-down-width&content-scaling=fixed&page-id=30%3A2&starting-point-node-id=34%3A348&show-proto-sidebar=1"
+                                target="_blank">피그마 보기</a>
+                            <a href="https://mine-perfume-lab.netlify.app" target="_blank">퍼블리싱보기</a>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <img src="포트폴리오 이미지/웹목업4.png.png" alt="">
+                        <div class="text-box link">
+                            <a href="https://snazzy-youtiao-5fcb68.netlify.app" target="_blank">퍼블리싱보기</a>
+                        </div>
+                    </div>
+                    <div class="item text-box">
+                        <h5>마인퍼퓸랩 쇼핑몰 리뉴얼 디자인/웹퍼블리싱</h5>
+                        <p>화려한 수식을 덜어내고 향 본연의 깊이에 집중하는 니치 향수 브랜드 마인퍼퓸랩의 온라인 스토어 리뉴얼입니다.<br>
+                            거친 스톤 텍스처와 볼드한 타이포그래피를 대비시켜 브랜드 특유의 러프하고 감각적인 아이덴티티를 시각적으로 풀어냈으며,<br>
+                            대표 향수 라인업과 브랜드 필름, 향조별 디스커버리 키트를 한 흐름으로 배치했습니다.<br>
+                            온라인 공간에서도 향의 무드를 생생하게 가늠하고 부담 없이 시향 키트까지 경험할 수 있도록 설계했습니다.</p>
+                        <p class="tool">#figma #html #css</p>
+                    </div>
+                    <div class="item text-box">
+                        <h5>가상 웹사이트 디자인/ 웹퍼블리싱</h5>
+                        <p>해외 팝 아티스트 아리아나 그란데의 음악과 브랜드, 다양한 활동을 한곳에서 경험할 수 있도록 기획한 아티스트 브랜드 플랫폼입니다.<br>공식 굿즈와 뷰티 브랜드 제품을
+                            소개하는 커머스 영역부터 디스코그래피, 뮤직비디오 등 아티스트 콘텐츠까지 통합적으로 구성했습니다.<br> 팬들이 아티스트의 다양한 매력을 발견하고 브랜드 경험을
+                            확장할 수
+                            있도록 디자인했습니다.</p>
+                        <p class="tool">#html #css #Photoshop</p>
+                    </div>
+                </div>
+            </section>
             <section class="section1 contents" id="sns콘텐츠">
                 <div class="section-title">
                     <h2><span>SNS</span> CONTENTS</h2>
@@ -381,96 +591,8 @@
             </section>
             <!--웹사이트 섹션-->
 
-            <section class="section3 website" id="웹사이트">
-                <div class="section-title">
-                    <h2><span>WEB SITE</span> DESIGN</h2>
-                </div>
-                <div class="container">
-                    <div class="item">
-                        <img src="포트폴리오 이미지/웹목업1.png" alt="">
-                        <div class="text-box link">
-                            <a href="피그마프로토타입주소" target="_blank">피그마</a>
-                            <a href="네트리파이주소" target="_blank">퍼블리싱보기</a>
-                        </div>
-                    </div>
-                    <div class="item">
-                        <img src="포트폴리오 이미지/웹목업2.png.png" alt="">
-                        <div class="text-box link">
-                            <a href="피그마프로토타입주소" target="_blank">피그마 보기</a>
-                            <a href="네트리파이주소" target="_blank">퍼블리싱보기</a>
-                        </div>
-                    </div>
 
-                    <div class="item text-box">
-                        <h5>웹 리뉴얼 디자인/ 웹퍼블리싱</h5>
-                        <p>기존 웹사이트의 정적인 구성을 벗어나 브랜드 정체성과 방향성을 새롭게 담아낸 웹 리뉴얼 프로젝트입니다.<br> 블랙·화이트의 강렬한 대비와 네온 옐로우 포인트 컬러를
-                            활용해 KQ만의 역동적인 에너지와 독창적인 음악적 이미지를 시각화했습니다.<br> 아티스트의 성장과 끊임없는 도전, 글로벌 시장으로의 확장성을 담아 미래지향적인 엔터테인먼트
-                            브랜드 경험을 구현했습니다.</p>
-                        <p class="tool">#Figma</p>
-                    </div>
-                    <div class="item text-box">
-                        <h5>웹 리뉴얼 디자인/ 웹퍼블리싱</h5>
-                        <p>힌스가 추구하는 자연스럽고 감각적인 아름다움을 효과적으로 전달하기 위한 공식 온라인 스토어 리뉴얼 프로젝트입니다.<br> 브랜드의 무드를 살린 비주얼과 제품 중심의 레이아웃을
-                            통해 상품의 매력을 직관적으로 전달하고, 베스트셀러와 신제품,<br>브랜드 콘텐츠 및 오프라인 스토어 정보를 유기적으로 구성했습니다.<br>일관된 브랜드 아이덴티티를 유지하면서
-                            제품 탐색과 구매로 이어지는 사용자 경험을 강화하는 데 중점을 두었습니다.</p>
-                        <p class="tool">#Figma</p>
-                    </div>
-                    <div class="item">
-                        <img src="포트폴리오 이미지/웹목업3.png.png" alt="">
-                        <div class="text-box link">
-                            <a href="피그마프로토타입주소" target="_blank">피그마 보기</a>
-                            <a href="네트리파이주소" target="_blank">퍼블리싱보기</a>
-                        </div>
-                    </div>
-                    <div class="item">
-                        <img src="포트폴리오 이미지/웹목업4.png.png" alt="">
-                        <div class="text-box link">
-                            <a href="피그마프로토타입주소" target="_blank">피그마 보기</a>
-                            <a href="네트리파이주소" target="_blank">퍼블리싱보기</a>
-                        </div>
-                    </div>
-                    <div class="item text-box">
-                        <h5>웹퍼블리싱</h5>
-                        <p>작업프로젝트 개요</p>
-                        <p class="tool">작업툴작성</p>
-                    </div>
-                    <div class="item text-box">
-                        <h5>가상 웹사이트 디자인/ 웹퍼블리싱</h5>
-                        <p>해외 팝 아티스트 아리아나 그란데의 음악과 브랜드, 다양한 활동을 한곳에서 경험할 수 있도록 기획한 아티스트 브랜드 플랫폼입니다.<br>공식 굿즈와 뷰티 브랜드 제품을
-                            소개하는 커머스 영역부터 디스코그래피, 뮤직비디오 등 아티스트 콘텐츠까지 통합적으로 구성했습니다.<br> 팬들이 아티스트의 다양한 매력을 발견하고 브랜드 경험을 확장할 수
-                            있도록 디자인했습니다.</p>
-                        <p class="tool">작업툴작성</p>
-                    </div>
-                </div>
-            </section>
-            <section class="section4 video" id="비디오">
-                <div class="section-title">
-                    <h2><span>VIDEOS</span></h2>
-                </div>
-                <div class="container">
-                    <div class="item">
-                        <img src="비디오썸2.jpg" alt="">
-                    </div>
-                    <div class="item">
-                        <img src="비디오썸1.jpg" alt="">
-                    </div>
-                    <div class="item">
-                        <img src="비디오썸3.jpg" alt="">
-                    </div>
-                    <div class="item text-box">
-                        <h5>심신안정 5가지 방법 카드뉴스</h5>
-                        <p class="tool">#Illustrator</p>
-                    </div>
-                    <div class="item text-box">
-                        <h5>마케팅 트랜드 카드뉴스</h5>
-                        <p class="tool">#Illustrator</p>
-                    </div>
-                    <div class="item text-box">
-                        <h5>심신안정 5가지 방법 카드뉴스</h5>
-                        <p class="tool">#Illustrator</p>
-                    </div>
-                </div>
-            </section>
+
         </div>
         <div class="pop">
             <div class="bg">
